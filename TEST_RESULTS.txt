@@ -1,0 +1,16 @@
+test_api_failure_payload (test_main.Tests.test_api_failure_payload) ... ok
+test_database_insert_and_repeat (test_main.Tests.test_database_insert_and_repeat) ... ok
+test_database_rollback (test_main.Tests.test_database_rollback) ... ok
+test_failure_does_not_write (test_main.Tests.test_failure_does_not_write) ... ok
+test_fetch_and_retry_configuration (test_main.Tests.test_fetch_and_retry_configuration) ... ok
+test_http_guard (test_main.Tests.test_http_guard) ... ok
+test_invalid_number (test_main.Tests.test_invalid_number) ... ok
+test_mapping (test_main.Tests.test_mapping) ... ok
+test_missing_field (test_main.Tests.test_missing_field) ... ok
+test_unknown_structure (test_main.Tests.test_unknown_structure) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.013s
+
+OK
+API request failed: ConnectionError
